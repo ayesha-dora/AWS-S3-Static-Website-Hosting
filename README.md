@@ -2,6 +2,9 @@
 
 ## Project Overview
 This is my first AWS cloud project. I created and hosted a personal portfolio website using Amazon S3.
+## Live Website
+
+[View My AWS Portfolio Website](http://ayesha-aws-static-website-2026.s3-website.ap-south-1.amazonaws.com)
 
 ## AWS Services Used
 - Amazon S3
